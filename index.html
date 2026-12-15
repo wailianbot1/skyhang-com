@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HS2 豪华版（DX）到底包含什么：本体、追加内容与正确安装顺序</title>
+<meta name="description" content="HS2 豪华版（DX）到底包含什么：本体、追加内容与正确安装顺序">
+<link rel="canonical" href="https://wailianbot1.github.io/skyhang-com/">
+<style>body{margin:0 auto;max-width:820px;padding:16px;background:#f6f8fb;color:#222;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}a{color:#1f5fbf}</style>
+</head>
+<body>
+<h1>HS2 豪华版（DX）到底包含什么：本体、追加内容与正确安装顺序</h1>
+<p>很多人第一次接触 Honey Select 2（下文简称 HS2）时，会在资料里同时看到「Libido」「DX」「豪华版」几个说法，弄不清它们是不是三款游戏。其实它们是同一款游戏的不同组合：Libido 是 2020 年推出的本体，DX 是后来在本体基础上加入追加内容的完整组合。把这个关系弄清楚，后面装插件、放人物卡才不会乱。</p>
+<h2>一、DX 和本体的关系</h2>
+<ul><li><strong>本体（Libido）</strong>：包含角色编辑、主线场景和工作室（Studio）。只装本体也能完整游玩。</li><li><strong>DX 追加内容</strong>：在本体上增加新的场景地图、服装、发型和部分新系统。它不是独立游戏，必须装在本体目录里。</li><li><strong>豪华版 / 整合版</strong>：一般指玩家把本体、DX 追加内容、中文化文件和常用插件提前装好的组合，打开就能用。</li></ul>
+<p>判断自己手里的是哪一种，最简单的方法是看游戏根目录：如果有 DX 追加内容，启动器里会有对应的版本信息，角色编辑里的服装和发型数量也会明显多于本体。</p>
+<h2>二、自己组装时的安装顺序</h2>
+<ol><li>先装本体，确认能正常进入角色编辑。</li><li>再装 DX 追加内容，安装路径选本体所在的同一个文件夹。</li><li>装完先启动一次，让游戏生成配置文件。</li><li>最后再放中文化文件和插件（例如 BepInEx 框架）。</li></ol>
+<p>顺序反过来最容易出问题：先装插件再装追加内容，追加内容可能覆盖掉插件改过的文件，表现为启动后黑屏或角色编辑里缺选项。</p>
+<h2>三、路径和空间</h2>
+<p>HS2 本体加 DX 追加内容，再加上常用插件和人物卡，占用空间通常在几十 GB。建议装在固态硬盘上，路径只用英文和数字，例如 D:\Games\HS2，不要放在桌面或带中文的文件夹里，否则部分插件读取路径时会出错。</p>
+<h2>四、装完后的检查清单</h2>
+<ul><li>启动器能打开，分辨率和画质能保存。</li><li>角色编辑能进，服装、发型列表比本体多。</li><li>工作室（Studio）能打开并读取场景。</li><li>人物卡放进 UserData\chara\female 后能在列表里看到。</li></ul>
+<h2>常见问答</h2>
+<p><strong>问：只有本体，能直接用别人分享的 DX 人物卡吗？</strong></p>
+<p>答：大部分能读，但卡里用到 DX 新增的服装或发型时，本体会用默认样式代替，看起来和截图不一样。</p>
+<p><strong>问：DX 追加内容装完要不要重新放中文化文件？</strong></p>
+<p>答：建议重新放一次。追加内容会更新部分文字资源，旧的中文化文件可能只覆盖到一半。</p>
+<p><strong>问：豪华版能不能再单独升级？</strong></p>
+<p>答：可以，但先备份 UserData，再按说明覆盖更新文件，更新后第一次启动要等它完成初始化。</p>
+<p>如果四项都正常，说明 DX 内容已经生效。想看 HS2 豪华版各部分的详细区别和配置建议，可以参考这篇整理：<a href="https://skyhang.com/flight/hs2-deluxe/?utm_source=github&amp;utm_medium=backlink&amp;utm_campaign=yx1215">HS2 豪华版内容与安装说明</a>。</p>
+<p>更多 i社游戏的中文资料、版本说明和安装教程，可以在 <a href="https://illusiong.com">illusiong.com</a> 查看。</p>
+<p>说明：本文是玩家自己整理的资料笔记，与 ILLUSION、ILLGAMES 无隶属关系；文中提到的游戏都仅 PC（Windows）、无手机版，手机上搜到的「安卓版」「iOS 版」都不是真的。</p>
+</body>
+</html>
